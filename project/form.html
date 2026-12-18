@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment System</title>
+    
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef5f7;
+    color: #263746;
+}
+
+header {
+    background: #087f8c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #087f8c;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    background: #087f8c;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #05636e;
+}
+
+#message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.appointment {
+    background: #f0fafa;
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 4px solid #087f8c;
+    border-radius: 6px;
+}
+
+.cancel-btn {
+    background: #d9534f;
+    margin-top: 10px;
+    padding: 8px 12px;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Online Appointment Booking System</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Book Your Appointment</h2>
+
+        <form id="appointmentForm">
+
+            <input type="text" id="name" placeholder="Patient Name" required>
+
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Dermatology</option>
+                <option>General Medicine</option>
+            </select>
+
+            <input type="text" id="doctor" placeholder="Doctor Name" required>
+
+            <label>Appointment Date</label>
+            <input type="date" id="date" required>
+
+            <label>Appointment Time</label>
+            <input type="time" id="time" required>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <h2>Appointment Details</h2>
+
+        <div id="appointmentList"></div>
+
+    </div>
+
+    <script src="Progress.js"></script>
+</body>
+
+</html>
+
